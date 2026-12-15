@@ -22,7 +22,7 @@ const fadeUp = {
 export default function Evenements() {
   return (
     <motion.main
-      className="overflow-x-hidden"
+      className="overflow-x-clip"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.5 }}
@@ -41,7 +41,6 @@ export default function Evenements() {
           text=""
           description=""
           title="Nos évènements"
-          image="/assets/images/team/team_image.jpg"
         />
       </motion.section>
 
@@ -50,7 +49,7 @@ export default function Evenements() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.9 }}
       >
         <Event
@@ -67,7 +66,7 @@ export default function Evenements() {
                 et concrétiser leurs ambitions.
 
                 Chaque événement est conçu pour{" "}
-                <span className="text-blue-900">
+                <span className="text-brand-violet">
                   inspirer, former et connecter
                 </span>
                 , afin de transformer des idées en projets
@@ -82,7 +81,7 @@ export default function Evenements() {
       <motion.section
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.1 }}
+        viewport={{ once: true, amount: 0.1 }}
         transition={{ duration: 1 }}
       >
         <EventSection />
@@ -92,7 +91,7 @@ export default function Evenements() {
       <motion.section
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <Footer />

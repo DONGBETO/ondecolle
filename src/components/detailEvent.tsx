@@ -29,7 +29,7 @@ const previewImages = hasMore ? images.slice(0, visibleCount) : images;
 const remaining = images.length - visibleCount;
 
   return (
-    <section className="bg-gray-100 min-h-screen py-20 overflow-x-hidden">
+    <section className="bg-brand-mist min-h-screen section-y overflow-x-clip">
       <div className="max-w-7xl px-4 md:px-8 mx-auto">
 
         {/* TITLE */}
@@ -37,7 +37,7 @@ const remaining = images.length - visibleCount;
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="text-3xl md:text-4xl font-bold text-yellow-400 mb-8"
+          className="title-section font-extrabold text-brand-violet mb-8"
         >
           {event.title}
         </motion.h1>
@@ -61,7 +61,7 @@ const remaining = images.length - visibleCount;
                 duration: 0.6,
                 delay: index * 0.15,
               }}
-              className="mb-6 text-gray-700 leading-8 text-justify"
+              className="mb-6 text-gray-700 leading-8 text-left md:text-justify hyphens-auto"
             >
               {paragraph.trim()}
             </motion.p>
@@ -96,7 +96,7 @@ const remaining = images.length - visibleCount;
       >
         <p className="text-gray-500 text-sm mb-2">Participants</p>
 
-        <h2 className="text-4xl font-bold text-yellow-400">
+        <h2 className="title-section font-extrabold text-brand-magenta">
           +{event.statNumber ?? 200}
         </h2>
 
@@ -111,11 +111,11 @@ const remaining = images.length - visibleCount;
       {images.length > 0 && (
         <>
           <motion.h2
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-2xl font-bold text-yellow-400 mb-6"
-          >
+ initial={{ opacity: 0, y: 30 }}
+ whileInView={{ opacity: 1, y: 0 }}
+ transition={{ duration: 0.6 }}
+ className="title-section font-extrabold text-brand-violet mb-6"
+ >
             Galerie photos de l’évènement
           </motion.h2>
 

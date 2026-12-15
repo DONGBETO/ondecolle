@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function Page() {
 
   return (
-    <MotionMain className="overflow-x-hidden">
+    <MotionMain className="overflow-x-clip">
 
       <Navbar />
 
@@ -39,7 +39,6 @@ export default function Page() {
           text=""
           description=""
           title="Notre Blog"
-          image="/assets/images/team/team_image.jpg"
         />
       </MotionSection>
 
@@ -47,7 +46,7 @@ export default function Page() {
       <MotionSection
         initial={{ opacity: 0, y: 80 }}
         animate={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.8 }}
       >
       <BlogContent />
@@ -57,7 +56,7 @@ export default function Page() {
       <MotionSection
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <Footer />

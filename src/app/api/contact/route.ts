@@ -113,7 +113,7 @@ export async function POST(req: Request) {
       ].join("\n"),
       html: `
         <div style="font-family: Arial, sans-serif; padding:20px;">
-          <h2 style="color:#1e3a8a;">Nouveau message reçu</h2>
+          <h2 style="color:#3d087b;">Nouveau message reçu</h2>
 
           <p><b>Nom :</b> ${e(data.nom)}</p>
           <p><b>Prénoms :</b> ${e(data.prenoms)}</p>
@@ -121,7 +121,7 @@ export async function POST(req: Request) {
           <p><b>Localisation :</b> ${localisation}</p>
           <p><b>Objet :</b> ${e(data.objet)}</p>
 
-          <div style="margin-top:15px; padding:15px; background:#f3f4f6; border-radius:8px; white-space:pre-wrap;">${e(data.message)}</div>
+          <div style="margin-top:15px; padding:15px; background:#f6f2fc; border-radius:8px; white-space:pre-wrap;">${e(data.message)}</div>
         </div>
       `,
     });

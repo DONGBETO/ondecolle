@@ -34,14 +34,14 @@ const stats: Stat[] = [
 
 export default function StatsSection() {
   return (
-    <section className="bg-gray-100 py-16">
+    <section className="bg-brand-mist section-y">
       <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
 
-        <h2 className="text-2xl md:text-3xl font-bold text-blue-900 mb-4">
+        <h2 className="title-section font-extrabold text-brand-violet mb-4">
           Notre impact en chiffres
         </h2>
 
-        <p className="text-blue-800 mb-2">
+        <p className="text-brand-royal mb-2">
           De l’idée à l’action !
         </p>
 
@@ -49,14 +49,14 @@ export default function StatsSection() {
           Nous ne faisons pas rêver. Nous faisons agir.
         </p>
 
-        <div className="bg-blue-900 rounded-2xl p-6 md:p-10">
+        <div className="bg-brand-violet rounded-3xl p-5 sm:p-8 md:p-10 shadow-lift">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {stats.map((stat, index) => (
               <div
                 key={index}
                 className="
-                  bg-gray-100
-                  rounded-lg
+                  bg-brand-mist
+                  rounded-2xl
                   p-6
                   flex
                   flex-col
@@ -64,13 +64,13 @@ export default function StatsSection() {
                   items-center
                   text-center
                   min-h-[160px]
-                  hover:scale-105
-                  transition
+                  hover:-translate-y-1
+                  transition-transform duration-300
                 "
               >
 
                 {/* Counter */}
-                <h3 className="text-yellow-500 text-2xl md:text-4xl font-bold mb-2">
+                <h3 className="text-brand-magenta title-section font-semibold mb-2">
 
                   <CountUp
                     end={stat.value}
@@ -84,7 +84,7 @@ export default function StatsSection() {
                 </h3>
 
                 {/* Label */}
-                <p className="text-blue-900 text-sm leading-relaxed">
+                <p className="text-brand-violet text-sm leading-relaxed">
                   {stat.label}
                 </p>
 

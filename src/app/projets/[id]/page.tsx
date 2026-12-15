@@ -70,13 +70,12 @@ export default async function Projet({
 
       <Hero
         title={projet.title}
-        image={projet.image || "/assets/images/hero_image_home.jpg"}
-        overlay={true}
       />
 
       <ProjetDetail
         title={projet.title}
         description={projet.description}
+        image={projet.image}
       />
 
       <Footer />

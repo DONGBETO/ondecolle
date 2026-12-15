@@ -1,15 +1,12 @@
 import "./globals.css";
-import { Poppins } from "next/font/google";
+import "@fontsource-variable/montserrat"; // titres (charte)
+import "@fontsource-variable/inter"; // texte courant (charte)
 import type { Metadata } from "next";
 import Script from "next/script";
 import Analytics from "@/src/components/analytic";
 import { GA_MEASUREMENT_ID } from "@/src/lib/gtag";
 import { siteConfig } from "@/src/config/site";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-});
+import Providers from "@/src/components/Providers";
 
 export const metadata: Metadata = {
   // Permet d'utiliser des chemins relatifs pour les images Open Graph / Twitter.
@@ -54,7 +51,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <body className={poppins.className}>
+      <body className="font-sans antialiased">
         {/* GOOGLE ANALYTICS */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
@@ -72,7 +69,7 @@ export default function RootLayout({
 
         <Analytics />
 
-        {children}
+        <Providers>{children}</Providers>
       </body>
     </html>
   );

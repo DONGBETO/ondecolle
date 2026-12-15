@@ -52,7 +52,7 @@ export default function CustomSelect() {
               }}
               className="
                 px-4 py-2 
-                hover:bg-blue-900 
+                hover:bg-brand-violet 
                 hover:text-white 
                 cursor-pointer
                 text-gray-500

@@ -1,6 +1,6 @@
 export default function ContactHero() {
   return (
-    <section className="bg-gray-100 py-16 sm:py-20 lg:py-24">
+    <section className="bg-brand-mist section-y">
       <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
         
         {/* Titre */}
@@ -9,8 +9,8 @@ export default function ContactHero() {
           sm:text-xl 
           md:text-2xl
           lg:text-4xl 
-          font-bold 
-          text-blue-900 
+          font-extrabold 
+          text-brand-violet 
           mb-6 sm:mb-8
         ">
           JEUNES ENTREPRENEURS : FAITES DÉCOLLER VOTRE PROJET !
@@ -24,11 +24,11 @@ export default function ContactHero() {
           text-gray-700 
           leading-relaxed 
           mb-6
-          text-justify
+          text-left md:text-justify hyphens-auto
         ">
           Vous portez une idée innovante ? Un projet qui pourrait changer votre
           communauté ou l’Afrique ?{" "}
-          <span className="font-semibold text-blue-900">
+          <span className="font-semibold text-brand-violet">
             Le Cdt Habib Aboukhedoud et son équipe
           </span>{" "}
           vous offre la piste d’envol : un accompagnement expert, des formations
@@ -43,7 +43,7 @@ export default function ContactHero() {
           md:text-lg 
           text-gray-700 
           leading-relaxed
-          text-justify
+          text-left md:text-justify hyphens-auto
         ">
           Nous cherchons des talents, de la passion et la volonté d’agir. Ne
           laissez pas votre potentiel inexploité. C’est le moment de transformer

@@ -23,12 +23,12 @@ const piliers: Pilier[] = [
 
 export default function PiliersSection() {
   return (
-    <section className="bg-gray-100 py-16">
+    <section className="bg-brand-mist section-y">
       
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         
         {/* Title */}
-        <h2 className="text-center text-2xl md:text-3xl font-bold text-blue-900 mb-12">
+        <h2 className="title-section text-center font-extrabold text-brand-violet mb-12">
           TROIS PILIERS D’ACTION
         </h2>
 

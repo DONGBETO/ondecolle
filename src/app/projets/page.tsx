@@ -21,7 +21,7 @@ const fadeUp = {
 export default function Projet() {
   return (
     <motion.main
-      className="overflow-x-hidden"
+      className="overflow-x-clip"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.5 }}
@@ -33,7 +33,7 @@ export default function Projet() {
         variants={fadeUp}
         initial="visible"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 1 }}
       >
         <Hero
@@ -41,7 +41,6 @@ export default function Projet() {
           text=""
           description="Ensemble, on décolle est un mouvement citoyen en pleine croissance, un écosystème où chaque acteur joue un rôle clé dans la transformation de la jeunesse africaine. Que vous soyez un jeune avec un rêve, un expert souhaitant partager son savoir, ou une entité désireuse d’investir dans un avenir prometteur, votre place est à nos côtés."
           title="PROJETS"
-          image="/assets/images/team/team_image.jpg"
         />
       </motion.div>
 
@@ -50,7 +49,7 @@ export default function Projet() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.1 }}
+        viewport={{ once: true, amount: 0.1 }}
         transition={{ duration: 0.9 }}
       >
       <Projets />
@@ -60,7 +59,7 @@ export default function Projet() {
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <Footer />

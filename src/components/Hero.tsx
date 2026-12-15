@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { memo } from "react";
@@ -12,9 +11,16 @@ type Props = {
   description?: string;
   buttonText?: string;
   buttonHref?: string;
-  image: string;
-  overlay?: boolean;
 };
+
+const ease = [0.22, 1, 0.36, 1] as const;
+
+const reveal = (delay: number) => ({
+  initial: { opacity: 0, y: 24 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true, amount: 0.3 },
+  transition: { duration: 0.8, delay, ease },
+});
 
 function Hero({
   text = "",
@@ -23,73 +29,39 @@ function Hero({
   description = "",
   buttonText = "",
   buttonHref = "/contacts",
-  image = "",
-  overlay = true,
 }: Props) {
+  const compact = !text && !subtitle && !description && !buttonText;
+
   return (
-    <section className="relative min-h-screen flex items-center justify-center text-center text-white overflow-hidden">
-
-      {/* Background image animée */}
-      <motion.div
-        initial={{ scale: 1.2 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.3 }}
-        transition={{ duration: 2 }}
-        className="absolute inset-0"
-      >
-        <Image
-          src={image}
-          alt=""
-          fill
-          sizes="100vw"
-          className="object-cover"
-          priority
-        />
-      </motion.div>
-
-      {/* Overlay */}
-      {overlay && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: false, amount: 0.3 }}
-          transition={{ duration: 1 }}
-          className="absolute inset-0 bg-blue-900/60"
-        />
-      )}
-
-      {/* Content */}
-      <div className="relative z-10 max-w-3xl px-4">
-
+    // Fond : violet profond de la charte, sans image ni overlay.
+    <section
+      className={`flex items-center justify-center bg-brand-violet px-4 py-16 text-center text-white sm:px-6 sm:py-20 ${
+        compact
+          ? "min-h-[40svh]"
+          : "min-h-[calc(100svh-4rem)] sm:min-h-[calc(100svh-5rem)]"
+      }`}
+    >
+      <div className="mx-auto max-w-4xl">
         {text && (
           <motion.p
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-            className="text-xl md:text-2xl font-bold text-white mb-4"
+            {...reveal(0.1)}
+            className="mb-4 font-display text-lg font-semibold text-white sm:text-xl md:text-2xl"
           >
             {text}
           </motion.p>
         )}
 
         <motion.h1
-          initial={{ opacity: 0, y: 60 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.3 }}
-          transition={{ duration: 0.9, delay: 0.4 }}
-          className="text-3xl md:text-5xl font-bold text-yellow-400 mb-4"
+          {...reveal(0.2)}
+          className="title-hero mb-5 font-display font-extrabold text-brand-gold"
         >
           {title}
         </motion.h1>
 
         {subtitle && (
           <motion.p
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
-            transition={{ duration: 0.7, delay: 0.6 }}
-            className="text-yellow-300 mb-4 text-xl"
+            {...reveal(0.35)}
+            className="mb-5 font-display text-lg font-semibold text-brand-cyan sm:text-xl md:text-2xl"
           >
             {subtitle}
           </motion.p>
@@ -97,36 +69,24 @@ function Hero({
 
         {description && (
           <motion.p
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
-            transition={{ duration: 0.7, delay: 0.8 }}
-            className="text-gray-200 mb-6 text-xl max-w-7xl mx-auto"
+            {...reveal(0.5)}
+            className="text-lead mx-auto mb-8 max-w-3xl text-white/85"
           >
             {description}
           </motion.p>
         )}
 
         {buttonText && (
-          <Link href={buttonHref} className="inline-block">
-          <motion.span
-            initial={{ opacity: 0, scale: 0.7 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: false, amount: 0.3 }}
-            transition={{
-              duration: 0.6,
-              delay: 1,
-              type: "spring",
-            }}
-            whileHover={{ scale: 1.08, y: -3 }}
-            whileTap={{ scale: 0.95 }}
-            className="inline-block bg-yellow-400 text-black px-6 py-3 text-2xl rounded-full font-semibold hover:bg-yellow-300 transition cursor-pointer"
-          >
-            {buttonText}
-          </motion.span>
-          </Link>
+          <motion.div {...reveal(0.65)}>
+            <Link
+              href={buttonHref}
+              className="inline-block rounded-full bg-brand-gold px-7 py-3.5 text-base font-semibold text-brand-violet shadow-lift
+                         hover:-translate-y-1 hover:bg-brand-gold-light hover:shadow-2xl active:translate-y-0 active:scale-95 sm:px-9 sm:text-lg"
+            >
+              {buttonText}
+            </Link>
+          </motion.div>
         )}
-
       </div>
     </section>
   );

@@ -20,10 +20,10 @@ export default function ProjectCard({
     <div
       className="
         bg-white 
-        rounded-xl 
+        rounded-3xl 
         overflow-hidden 
-        shadow-md 
-        hover:shadow-xl 
+        shadow-soft 
+        hover:shadow-lift 
         transition 
         duration-300
         hover:-translate-y-1
@@ -45,7 +45,7 @@ export default function ProjectCard({
       {/* Content */}
       <div className="p-4 sm:p-5">
         {title && (
-          <h3 className="text-lg font-bold text-blue-900 mb-2">
+          <h3 className="text-lg font-semibold text-brand-violet mb-2">
             {title}
           </h3>
         )}
@@ -65,7 +65,7 @@ export default function ProjectCard({
         {id && (
           <Link
             href={`/projets/${id}`}
-            className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-300 transition cursor-pointer"
+            className="inline-block bg-brand-gold text-brand-violet px-4 py-2 rounded-full text-sm font-semibold hover:bg-brand-gold-light transition cursor-pointer"
           >
             Voir le projet
           </Link>

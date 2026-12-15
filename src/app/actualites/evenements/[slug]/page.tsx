@@ -69,8 +69,6 @@ export default async function EventDetailPage({
 
       <Hero
         title="Détails de l'évènement"
-        image="/assets/images/team/team_image.jpg"
-        overlay={true}
       />
 
       <EventDetail event={event} />

@@ -21,16 +21,10 @@ import {
 
 export default function Home() {
   return (
-    <main className="overflow-hidden">
+    <main className="overflow-x-clip">
       
       {/* Navbar */}
-      <motion.div
-        variants={fadeIn}
-        initial="visible"
-        animate="visible"
-      >
-        <Navbar />
-      </motion.div>
+      <Navbar />
 
       {/* Hero */}
       <motion.section
@@ -44,7 +38,6 @@ export default function Home() {
           subtitle="Dans la discipline, la rigueur, la détermination et la foi."
           description="Parce que chaque rêve mérite une piste d’envol, nous aidons gratuitement les jeunes à transformer leurs idées en projets concrets, durables et financés."
           buttonText="DEVENIR PARTENAIRE"
-          image="/assets/images/team/team_image.jpg"
         />
       </motion.section>
 
@@ -53,7 +46,7 @@ export default function Home() {
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
         <Vision
           title="NOTRE VISION"
@@ -66,7 +59,7 @@ export default function Home() {
               </p>
 
               <p>
-                <span className="font-semibold text-blue-900">
+                <span className="font-semibold text-brand-violet">
                   Notre vision :
                 </span>{" "}
                 détecter, accompagner et propulser la jeunesse africaine vers le succès.
@@ -81,7 +74,7 @@ export default function Home() {
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
         <Objectif />
       </motion.section>
@@ -91,7 +84,7 @@ export default function Home() {
         variants={fadeUp}
         initial="visible"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
         <Partenaire />
       </motion.section>
@@ -101,7 +94,7 @@ export default function Home() {
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
         <PiliersSection />
       </motion.section>
@@ -111,7 +104,7 @@ export default function Home() {
         variants={scaleIn}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
       <ImpactSecteion />
       </motion.section>
@@ -121,7 +114,7 @@ export default function Home() {
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
       <VideoSection />
       </motion.section>
@@ -131,20 +124,20 @@ export default function Home() {
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
       <TestimonialSection />
       </motion.section>
 
       {/* Footer */}
-      <motion.footer
+      <motion.div
         variants={fadeIn}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.1 }}
       >
         <Footer />
-      </motion.footer>
+      </motion.div>
 
     </main>
   );
