@@ -27,16 +27,16 @@ const item = {
 
 export default function ProjectsSection() {
   return (
-    <section className="bg-gray-100 py-16 sm:py-20 overflow-x-hidden">     
+    <section className="bg-brand-mist section-y overflow-x-clip">     
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Title */}
         <motion.h2
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false }}
-          transition={{ duration: 0.7 }}
-          className="text-2xl sm:text-3xl font-bold text-blue-900 text-center mb-12"
-        >
+ initial={{ opacity: 0, y: 40 }}
+ whileInView={{ opacity: 1, y: 0 }}
+ viewport={{ once: true }}
+ transition={{ duration: 0.7 }}
+ className="title-section font-extrabold text-brand-violet text-center mb-12"
+ >
           NOS PROJETS
         </motion.h2>
 
@@ -45,7 +45,7 @@ export default function ProjectsSection() {
           variants={container}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: false, amount: 0.1 }}
+          viewport={{ once: true, amount: 0.1 }}
           className="
             grid 
             grid-cols-1 
@@ -62,10 +62,7 @@ export default function ProjectsSection() {
                 duration: 0.7,
                 ease: "easeOut",
               }}
-              whileHover={{
-                y: -8,
-                scale: 1.02,
-              }}
+              whileHover={{ y: -6 }}
             >
               <ProjectCard
                 image={project.image}

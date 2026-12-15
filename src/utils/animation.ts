@@ -9,8 +9,8 @@ export const fadeIn: Variants = {
     opacity: 1,
 
     transition: {
-      duration: 0.6,
-      ease: "easeOut",
+      duration: 0.8,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -18,7 +18,7 @@ export const fadeIn: Variants = {
 export const fadeUp: Variants = {
   hidden: {
     opacity: 0,
-    y: 60,
+    y: 28,
   },
 
   visible: {
@@ -26,8 +26,8 @@ export const fadeUp: Variants = {
     y: 0,
 
     transition: {
-      duration: 0.6,
-      ease: "easeOut",
+      duration: 0.8,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -35,7 +35,7 @@ export const fadeUp: Variants = {
 export const fadeDown: Variants = {
   hidden: {
     opacity: 0,
-    y: -60,
+    y: -28,
   },
 
   visible: {
@@ -43,8 +43,8 @@ export const fadeDown: Variants = {
     y: 0,
 
     transition: {
-      duration: 0.6,
-      ease: "easeOut",
+      duration: 0.8,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -52,7 +52,7 @@ export const fadeDown: Variants = {
 export const fadeLeft: Variants = {
   hidden: {
     opacity: 0,
-    x: 60,
+    x: 28,
   },
 
   visible: {
@@ -60,8 +60,8 @@ export const fadeLeft: Variants = {
     x: 0,
 
     transition: {
-      duration: 0.6,
-      ease: "easeOut",
+      duration: 0.8,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -69,7 +69,7 @@ export const fadeLeft: Variants = {
 export const fadeRight: Variants = {
   hidden: {
     opacity: 0,
-    x: -60,
+    x: -28,
   },
 
   visible: {
@@ -77,8 +77,8 @@ export const fadeRight: Variants = {
     x: 0,
 
     transition: {
-      duration: 0.6,
-      ease: "easeOut",
+      duration: 0.8,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -86,7 +86,7 @@ export const fadeRight: Variants = {
 export const scaleIn: Variants = {
   hidden: {
     opacity: 0,
-    scale: 0.9,
+    scale: 0.96,
   },
 
   visible: {
@@ -94,8 +94,8 @@ export const scaleIn: Variants = {
     scale: 1,
 
     transition: {
-      duration: 0.5,
-      ease: "easeOut",
+      duration: 0.7,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };
@@ -105,7 +105,7 @@ export const staggerContainer: Variants = {
 
   visible: {
     transition: {
-      staggerChildren: 0.2,
+      staggerChildren: 0.12,
     },
   },
 };
@@ -113,7 +113,7 @@ export const staggerContainer: Variants = {
 export const staggerItem: Variants = {
   hidden: {
     opacity: 0,
-    y: 40,
+    y: 24,
   },
 
   visible: {
@@ -121,8 +121,8 @@ export const staggerItem: Variants = {
     y: 0,
 
     transition: {
-      duration: 0.5,
-      ease: "easeOut",
+      duration: 0.7,
+      ease: [0.22, 1, 0.36, 1],
     },
   },
 };

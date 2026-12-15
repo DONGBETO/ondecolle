@@ -15,7 +15,7 @@ const fadeUp = {
 
 export default function Contactez() {
   return (
-    <motion.main className="overflow-x-hidden">
+    <motion.main className="overflow-x-clip">
 
       <Navbar />
 
@@ -30,7 +30,6 @@ export default function Contactez() {
           text=""
           description="Ensemble, on décolle est un mouvement citoyen en pleine croissance, un écosystème où chaque acteur joue un rôle clé dans la transformation de la jeunesse africaine. Que vous soyez un jeune avec un rêve, un expert souhaitant partager son savoir, ou une entité désireuse d'investir dans un avenir prometteur, votre place est à nos côtés."
           title="CONTACTS"
-          image="/assets/images/team/team_image.jpg"
         />
       </motion.section>
 
@@ -39,7 +38,7 @@ export default function Contactez() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.8 }}
       >
         <Equipe />
@@ -49,7 +48,7 @@ export default function Contactez() {
       <motion.section
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.9 }}
       >
         <Contact />
@@ -59,7 +58,7 @@ export default function Contactez() {
       <motion.section
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <Footer />

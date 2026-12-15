@@ -49,14 +49,14 @@ export default function AutoTextarea({ name, value, onChange }: Props) {
         rounded-md 
         px-4 py-2 
         text-sm 
-        placeholder:text-gray-400
+        placeholder:text-gray-400 text-base sm:text-sm
         resize-none
         overflow-hidden
         focus:outline-none 
         focus:ring-2 
-        focus:ring-yellow-400
+        focus:ring-brand-royal/40
         transition-all duration-200
-        text-gray-700
+        text-brand-ink
       "
     />
   );

@@ -8,35 +8,22 @@ export function BtnCard({
   href?: string;
 }) {
   return (
-    <div>
-      <Link
-        href={href}
-        className="
-          inline-block
-          bg-yellow-400 
-          text-gray-800 
-          font-semibold 
-          rounded-full
-          md:rounded-full 
-          sm:rounded-md
-          cursor-pointer
-          px-4 py-2 
-          sm:px-3 sm:py-2.5 
-          md:px-6 md:py-3
-          text-sm 
-          sm:text-base 
-          md:text-md
-          hover:bg-yellow-300 
-          transition
-          mt-2 sm:mt-4 md:mt-16
-          mb-2 sm:mb-4 md:mb-20
-          active:scale-95
-          shadow-md hover:shadow-lg
-          scale-100 hover:scale-105
-        "
-      >
-        {text}
-      </Link>
-    </div>
+    <Link
+      href={href}
+      className="
+        inline-flex items-center justify-center text-center
+        w-full sm:w-auto
+        rounded-full
+        bg-brand-gold text-brand-violet
+        font-semibold
+        px-6 py-3
+        text-sm sm:text-base
+        shadow-soft
+        hover:bg-brand-gold-light hover:-translate-y-1 hover:shadow-lift
+        active:translate-y-0 active:scale-95
+      "
+    >
+      {text}
+    </Link>
   );
 }

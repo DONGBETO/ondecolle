@@ -19,7 +19,7 @@ export default function BlogCard({
   category,
 }: Props) {
   return (
-    <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 flex flex-col h-full">
+    <div className="bg-white rounded-3xl overflow-hidden shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-500 flex flex-col h-full">
 
       {/* IMAGE ZOOM */}
       <div className="relative overflow-hidden h-52">
@@ -36,12 +36,12 @@ export default function BlogCard({
       <div className="p-5 flex flex-col flex-1">
 
         {category && (
-          <span className="text-xs font-semibold text-blue-600 uppercase">
+          <span className="text-xs font-semibold text-brand-royal uppercase">
             {category}
           </span>
         )}
         <Link href={`/actualites/blog/${slug}`}>
-          <h3 className="text-lg font-bold text-gray-800 mt-2 line-clamp-2 hover:underline hover:cursor-pointer">
+          <h3 className="text-lg font-semibold text-brand-violet mt-2 line-clamp-2 hover:text-brand-royal hover:cursor-pointer">
             {title}
           </h3>
         </Link>
@@ -57,11 +57,11 @@ export default function BlogCard({
 
           <Link
             href={`/actualites/blog/${slug}`}
-            className="text-sm font-semibold text-yellow-300 py-2 transition cursor-pointer"
+            className="text-sm font-semibold text-brand-royal py-2 cursor-pointer hover:text-brand-violet"
           >
             Lire plus
           </Link>
-            <MoveRight className="text-yellow-300 w-4 mt-0.5 transition cursor-pointer"/>
+            <MoveRight className="text-brand-royal w-4 mt-0.5"/>
         </div>
 
       </div>

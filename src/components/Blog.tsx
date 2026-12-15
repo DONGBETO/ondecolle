@@ -25,10 +25,10 @@ export default function Blog({ page }: Props) {
   );
 
   return (
-    <section className="bg-gray-100 py-16">
-      <div className="max-w-7xl mx-auto px-4">
+    <section className="bg-brand-mist section-y">
+      <div className="max-w-7xl mx-auto px-4 md:px-8">
 
-        <h2 className="text-3xl font-bold text-center text-blue-900 mb-12">
+        <h2 className="title-section font-extrabold text-center text-brand-violet mb-12">
           NOS ARTICLES
         </h2>
 
@@ -40,7 +40,7 @@ export default function Blog({ page }: Props) {
         </div>
 
         {/* Pagination */}
-        <div className="flex justify-center mt-10 space-x-2">
+        <div className="flex flex-wrap justify-center gap-2 mt-10">
           {Array.from({ length: totalPages }, (_, index) => {
             const page = index + 1;
 
@@ -51,8 +51,8 @@ export default function Blog({ page }: Props) {
                 aria-current={currentPage === page ? "page" : undefined}
                 className={`w-10 h-10 flex items-center justify-center rounded-md border ${
                     currentPage === page
-                    ? "bg-yellow-400 text-white"
-                    : "bg-transparent text-gray-700 hover:bg-gray-200"
+                    ? "bg-brand-violet text-white border-brand-violet"
+                    : "bg-transparent text-gray-700 hover:bg-brand-mist"
                 }`}
                 scroll={true}
                 >

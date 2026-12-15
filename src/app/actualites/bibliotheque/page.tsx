@@ -14,7 +14,7 @@ const fadeUp = {
 
 export default function Bibliotheque() {
   return (
-    <motion.main className="overflow-x-hidden">
+    <motion.main className="overflow-x-clip">
 
       <Navbar />
 
@@ -29,7 +29,6 @@ export default function Bibliotheque() {
           text=""
           description=""
           title="Notre bibliothèque de ressources"
-          image="/assets/images/team/team_image.jpg"
         />
       </motion.section>
 
@@ -38,7 +37,7 @@ export default function Bibliotheque() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.8 }}
       >
         <BiblioText
@@ -48,7 +47,7 @@ export default function Bibliotheque() {
               <p>
                 Développez vos compétences, enrichissez vos connaissances et
                 prenez votre avenir en main grâce à la nouvelle{" "}
-                <span className="font-bold text-blue-900">
+                <span className="font-bold text-brand-violet">
                   Bibliothèque Gratuite !
                 </span>{" "}
                 Pensée comme un véritable accélérateur de potentiel, cette
@@ -68,7 +67,7 @@ export default function Bibliotheque() {
       <motion.section
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <Footer />

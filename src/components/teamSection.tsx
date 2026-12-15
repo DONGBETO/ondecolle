@@ -7,7 +7,7 @@ import { fadeUp, staggerContainer, staggerItem } from "@/src/utils/animation";
 
 export default function TeamSection() {
   return (
-    <section className="bg-gray-100 py-16 sm:py-20 lg:py-24">
+    <section className="bg-brand-mist section-y">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
 
         <motion.div
@@ -17,7 +17,7 @@ export default function TeamSection() {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900">
+          <h2 className="title-section font-extrabold text-brand-violet">
             NOTRE ÉQUIPE
           </h2>
 

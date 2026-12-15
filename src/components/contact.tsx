@@ -104,39 +104,39 @@ export default function ContactSection() {
   };
 
   const inputClass =
-    "w-full border border-gray-200 rounded-lg px-4 py-3 text-sm outline-none transition focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 bg-white placeholder:text-gray-300 text-gray-500";
+    "w-full border border-gray-200 rounded-xl px-4 py-3 text-base sm:text-sm outline-none transition focus:ring-2 focus:ring-brand-royal/40 focus:border-brand-royal bg-white placeholder:text-gray-400 text-brand-ink";
 
   return (
-    <section className="bg-white py-16 sm:py-20 overflow-x-hidden">
+    <section className="bg-white section-y overflow-x-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row gap-10">
 
         {/* LEFT */}
         <motion.div
-          initial={{ opacity: 0, x: -60 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: false }}
+          initial={{ opacity: 0, y: 28 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.7 }}
           className="w-full lg:w-[40%]"
         >
-          <h2 className="text-xl sm:text-2xl font-bold text-blue-900 mb-8">
+          <h2 className="title-section font-extrabold text-brand-violet mb-8">
             CONTACTEZ-NOUS ICI
           </h2>
 
           <div className="space-y-6 text-gray-700">
             <div>
-              <h3 className="font-semibold text-blue-900">Adresse</h3>
+              <h3 className="font-semibold text-brand-violet">Adresse</h3>
               <p>{siteConfig.contact.address}</p>
             </div>
 
             <div>
-              <h3 className="font-semibold text-blue-900">Email</h3>
+              <h3 className="font-semibold text-brand-violet">Email</h3>
               <a href={`mailto:${siteConfig.contact.email}`} className="hover:underline">
                 {siteConfig.contact.email}
               </a>
             </div>
 
             <div>
-              <h3 className="font-semibold text-blue-900">Téléphone</h3>
+              <h3 className="font-semibold text-brand-violet">Téléphone</h3>
               <a href={`tel:${siteConfig.contact.phone.replace(/\s/g, "")}`} className="hover:underline">
                 {siteConfig.contact.phone}
               </a>
@@ -146,17 +146,16 @@ export default function ContactSection() {
 
         {/* RIGHT FORM */}
         <motion.div
-          initial={{ opacity: 0, x: 60 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: false }}
+          initial={{ opacity: 0, y: 28 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="w-full lg:w-[60%] bg-white rounded-2xl shadow-xl p-6 sm:p-8"
+          className="w-full lg:w-[60%] bg-white rounded-3xl shadow-lift ring-1 ring-brand-violet/10 p-5 sm:p-8"
         >
           <form onSubmit={handleSubmit} noValidate className="space-y-5">
 
             {/* Prénoms */}
             <motion.input
-              whileFocus={{ scale: 1.01 }}
               name="prenoms"
               value={form.prenoms}
               onChange={handleChange}
@@ -169,7 +168,6 @@ export default function ContactSection() {
 
             {/* Nom */}
             <motion.input
-              whileFocus={{ scale: 1.01 }}
               name="nom"
               value={form.nom}
               onChange={handleChange}
@@ -182,7 +180,6 @@ export default function ContactSection() {
 
             {/* Email */}
             <motion.input
-              whileFocus={{ scale: 1.01 }}
               name="email"
               value={form.email}
               onChange={handleChange}
@@ -202,9 +199,9 @@ export default function ContactSection() {
               onChange={handleChange}
               className={inputClass}
             >
-            <option value="" className="text-gray-700 hover:bg-blue-900">Êtes-vous au Bénin ?</option>
-            <option value="oui" className="text-gray-700 hover:bg-blue-900">Oui</option>
-            <option value="non" className="text-gray-700 hover:bg-blue-900">Non</option>
+            <option value="" className="text-gray-700 hover:bg-brand-violet">Êtes-vous au Bénin ?</option>
+            <option value="oui" className="text-gray-700 hover:bg-brand-violet">Oui</option>
+            <option value="non" className="text-gray-700 hover:bg-brand-violet">Non</option>
             </select>
 
             {/* CONDITIONAL */}
@@ -265,14 +262,14 @@ export default function ContactSection() {
             <motion.button
               type="submit"
               disabled={loading}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.97 }}
               className="
                 w-full
-                bg-yellow-400
-                text-black
+                bg-brand-gold
+                text-brand-violet
                 py-3
-                rounded-lg
+                rounded-full
                 font-semibold
                 transition
                 shadow-md

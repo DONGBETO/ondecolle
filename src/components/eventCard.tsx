@@ -24,21 +24,21 @@ export default function EventCard({
     <motion.div
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false, amount: 0.2 }}
+      viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.7 }}
       whileHover={{ y: -8 }}
       className="
         group
         relative
-        rounded-2xl
+        rounded-3xl
         overflow-hidden
-        shadow-lg
+        shadow-soft
         cursor-pointer
       "
     >
 
       {/* IMAGE */}
-      <div className="relative w-full h-105 overflow-hidden">
+      <div className="relative w-full h-[24rem] sm:h-[26rem] lg:h-[28rem] overflow-hidden">
 
         <motion.div
           whileHover={{ scale: 1.08 }}
@@ -117,7 +117,7 @@ export default function EventCard({
         <motion.div
           initial={{ y: 40, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
-          viewport={{ once: false }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
 
@@ -125,10 +125,10 @@ export default function EventCard({
             <h3
               className="
                 text-white
-                text-2xl
-                font-bold
+                text-xl sm:text-2xl
+                font-semibold
                 mb-3
-                hover:text-yellow-400
+                hover:text-brand-gold
                 hover:underline
                 transition
               "
@@ -142,10 +142,10 @@ export default function EventCard({
               text-gray-200
               text-sm
               leading-relaxed
-              opacity-0
-              group-hover:opacity-100
-              translate-y-4
-              group-hover:translate-y-0
+              opacity-100 translate-y-0
+              md:opacity-0 md:translate-y-4
+              md:group-hover:opacity-100
+              md:group-hover:translate-y-0
               transition-all
               duration-500
             "
@@ -158,8 +158,8 @@ export default function EventCard({
               mt-4
               text-gray-300
               text-sm
-              opacity-0
-              group-hover:opacity-100
+              md:opacity-0
+              md:group-hover:opacity-100
               transition-all
               duration-500
             "

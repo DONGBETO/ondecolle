@@ -1,28 +1,124 @@
 @import "tailwindcss";
 
+/* ------------------------------------------------------------------ */
+/*  Charte graphique « Ensemble, on décolle » — v1.0 (octobre 2026)    */
+/* ------------------------------------------------------------------ */
+
+@theme {
+  /* Palette officielle */
+  --color-brand-violet: #3d087b; /* Violet profond — Leadership, ambition, dignité */
+  --color-brand-royal: #0754c9; /* Bleu royal — Confiance, éducation, crédibilité */
+  --color-brand-cyan: #08aedd; /* Cyan avenir — Ouverture, innovation */
+  --color-brand-magenta: #a50aa5; /* Magenta jeunesse — Créativité, énergie */
+  --color-brand-gold: #f2a900; /* Or accent — Espoir, réussite, excellence */
+
+  /* Déclinaisons utilitaires (survols, fonds doux) */
+  --color-brand-violet-dark: #2a0558;
+  --color-brand-gold-light: #ffbf2e;
+  --color-brand-mist: #f6f2fc; /* fond de section très léger, teinté violet */
+  --color-brand-ink: #241a3a; /* texte courant */
+
+  /* Typographie : Montserrat (titres) + Inter (texte) */
+  --font-display: "Montserrat Variable", "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Ombres douces et colorées (plus fluides que le noir pur) */
+  --shadow-soft: 0 6px 24px -8px rgb(61 8 123 / 0.18);
+  --shadow-lift: 0 18px 40px -14px rgb(61 8 123 / 0.28);
+
+  /* Courbe d'animation partagée */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Utilitaires fluides : l'échelle s'adapte en continu à la largeur d'écran */
+@utility section-y {
+  padding-block: clamp(3.5rem, 2.5rem + 4vw, 5rem);
+}
+
+@utility title-section {
+  font-size: clamp(1.625rem, 1.25rem + 1.6vw, 2.5rem);
+  line-height: 1.15;
+}
+
+@utility title-hero {
+  font-size: clamp(2.1rem, 1.3rem + 3.6vw, 4.25rem);
+  line-height: 1.08;
+}
+
+@utility text-lead {
+  font-size: clamp(1rem, 0.94rem + 0.3vw, 1.2rem);
+  line-height: 1.7;
+}
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: var(--color-brand-ink);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #ededed;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-weight: 400; /* Inter Regular */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-wrap: break-word;
+  }
+
+  /* Titres : Montserrat — ExtraBold (principal), SemiBold (sous-titres) */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  h1,
+  h2 {
+    font-weight: 800;
+  }
+  h3,
+  h4 {
+    font-weight: 600;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: var(--color-brand-gold);
+    color: var(--color-brand-violet);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand-cyan);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Transitions douces par défaut sur les éléments interactifs */
+  a,
+  button {
+    transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+    transition-duration: 250ms;
+    transition-timing-function: var(--ease-out-expo);
+  }
 }
 
 /* Scrollbar personnalisée */
@@ -35,15 +131,29 @@ body {
 }
 
 .custom-scroll::-webkit-scrollbar-thumb {
-  background-color: #1e3a8a; /* bleu foncé (blue-900) */
+  background-color: var(--color-brand-violet);
   border-radius: 10px;
 }
 
 .custom-scroll::-webkit-scrollbar-thumb:hover {
-  background-color: #1e40af;
+  background-color: var(--color-brand-royal);
 }
 
 .custom-scroll {
   scrollbar-width: thin;
-  scrollbar-color: #1e3a8a transparent;
+  scrollbar-color: var(--color-brand-violet) transparent;
+}
+
+/* Respect des préférences d'accessibilité : pas d'animation forcée */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

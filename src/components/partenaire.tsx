@@ -8,7 +8,7 @@ import { partners } from "../data/partenaires";
 
 export default function PartnersSection() {
   return (
-    <section className="py-20 bg-white">
+    <section className="section-y bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ">
         
         {/* Title */}
@@ -19,7 +19,7 @@ export default function PartnersSection() {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-blue-900">
+          <h2 className="title-section font-extrabold text-brand-violet">
             NOS PARTENAIRES
           </h2>
 
@@ -42,7 +42,7 @@ export default function PartnersSection() {
             <motion.div
               key={partner.name}
               variants={staggerItem}
-              className="flex flex-col items-center justify-center bg-gray-50 rounded-xl p-6 hover:shadow-md transition duration-300 text-center"
+              className="flex flex-col items-center justify-center bg-brand-mist rounded-xl p-6 hover:shadow-md transition duration-300 text-center"
             >
               {/* Logo */}
               <div className="relative w-28 h-16 mb-3">

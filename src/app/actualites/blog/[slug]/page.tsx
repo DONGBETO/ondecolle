@@ -68,17 +68,16 @@ export default async function BlogDetail({ params }: Props) {
           text=""
           description=""
           title="Détails du blog"
-          image={post.image}
         />
 
-        <article className="max-w-7xl mx-auto px-4 md:px-8 py-16">
-          <h1 className="text-3xl font-bold text-blue-900 mb-2">
+        <article className="max-w-7xl mx-auto px-4 md:px-8 section-y">
+          <h1 className="title-section font-extrabold text-brand-violet mb-3">
             {post.title}
           </h1>
 
           <p className="text-sm text-gray-500 mb-6">
             {post.date} • {post.author} • {post.readingTime} •{" "}
-            <span className="text-yellow-300 font-semibold">
+            <span className="text-brand-magenta font-semibold">
               {post.category}
             </span>
           </p>
@@ -89,7 +88,7 @@ export default async function BlogDetail({ params }: Props) {
 
           <Link
             href="/actualites/blog"
-            className="inline-block px-4 mt-8 text-sm text-white font-semibold bg-yellow-300 hover:bg-yellow-500 py-2 transition cursor-pointer rounded-xl scale-100 hover:scale-105"
+            className="inline-block px-4 mt-8 text-sm font-semibold bg-brand-gold text-brand-violet hover:bg-brand-gold-light py-3 px-6 rounded-full shadow-soft hover:-translate-y-0.5"
           >
             Retour aux blogs
           </Link>

@@ -15,13 +15,15 @@ export const siteConfig = {
   url: resolveSiteUrl(),
   description:
     "Plateforme officielle de la Fondation Habib dédiée à la jeunesse, l’innovation et l’entrepreneuriat.",
-  ogImage: "/assets/images/team/team_image.jpg",
-  logo: "/assets/logos/logoo.png",
+  ogImage: "/assets/og-image.png",
+  logo: "/assets/logos/logo.png",
+  logoWhite: "/assets/logos/logo-white.png",
+  tagline: "S’unir pour servir, déterminés à construire",
   mission:
     "Notre mission : détecter, accompagner et propulser la jeunesse africaine vers le succès.",
   contact: {
     email: "contact@ondecolle.com",
-    phone: "+229 01 61 93 93 10",
+    phone: "+229 01 52 61 34 34",
     address: "Cotonou - Fidjrossè (Bénin)",
   },
   socials: {

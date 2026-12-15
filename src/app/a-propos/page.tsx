@@ -29,7 +29,7 @@ export default function About() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.6 }}
-      className="overflow-x-hidden"
+      className="overflow-x-clip"
     >
       <Navbar />
 
@@ -38,14 +38,13 @@ export default function About() {
         variants={fadeUp}
         initial="visible"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 1 }}
       >
         <Hero
           text="Découvrez le mouvement citoyen"
           subtitle="Le mouvement citoyen qui propulse la jeunesse africaine"
           title="ENSEMBLE, ON DÉCOLLE !"
-          image="/assets/images/team/team_image.jpg"
         />
       </motion.div>
 
@@ -54,7 +53,7 @@ export default function About() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.9 }}
       >
         <EngagementSection
@@ -69,7 +68,7 @@ export default function About() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 1 }}
       >
         <Vision
@@ -83,7 +82,7 @@ export default function About() {
               </p>
 
               <p>
-                <span className="font-semibold text-blue-900">
+                <span className="font-semibold text-brand-violet">
                   Notre mission :
                 </span>{" "}
                 Lever les freins (manque de moyens, d’encadrement, de réseau)
@@ -91,7 +90,7 @@ export default function About() {
               </p>
 
               <p>
-                <span className="font-semibold text-blue-900">
+                <span className="font-semibold text-brand-violet">
                   Notre Vision :
                 </span>{" "}
                 Bâtir une Afrique où chaque jeune a la chance de transformer
@@ -113,7 +112,7 @@ export default function About() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <InitiativeSection
@@ -127,7 +126,7 @@ export default function About() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
       >
         <Personnalite
@@ -136,7 +135,7 @@ export default function About() {
           paragraphs={
             <>
               <p>
-                <span className="font-semibold text-blue-900">
+                <span className="font-semibold text-brand-violet">
                   Habib Aboukhedoud
                 </span>{" "}
                 est un pilote de ligne chevronné béninois avec plus de 26 ans d’expérience et plus
@@ -182,7 +181,7 @@ export default function About() {
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
         transition={{ duration: 1.2 }}
       >
         <Footer />

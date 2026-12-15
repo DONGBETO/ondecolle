@@ -22,22 +22,22 @@ export default function BiblioCard({
     <motion.div
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false, amount: 0.2 }}
+      viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.7 }}
       whileHover={{ y: -10 }}
       className="
         bg-white
-        rounded-2xl
+        rounded-3xl
         overflow-hidden
-        shadow-md
-        hover:shadow-2xl
+        shadow-soft
+        hover:shadow-lift
         transition-all
         duration-300
       "
     >
 
       {/* IMAGE */}
-      <div className="relative w-full h-[420px] overflow-hidden">
+      <div className="relative w-full h-[340px] sm:h-[420px] overflow-hidden">
 
         <motion.div
           whileHover={{ scale: 1.08 }}
@@ -60,7 +60,7 @@ export default function BiblioCard({
       <div className="p-5 sm:p-6">
 
         {title && (
-          <h3 className="text-lg font-bold text-blue-900 mb-2">
+          <h3 className="text-lg font-semibold text-brand-violet mb-2">
             {title}
           </h3>
         )}
@@ -83,13 +83,13 @@ export default function BiblioCard({
             inline-flex
             items-center
             justify-center
-            bg-yellow-400
-            text-black
+            bg-brand-gold
+            text-brand-violet
             px-5 py-2.5
             rounded-full
             text-sm
             font-semibold
-            hover:bg-yellow-300
+            hover:bg-brand-gold-light
             transition
             shadow-sm
           "
